@@ -58,7 +58,10 @@
 
 // });
 </script>
-<?php $level = $this->session->fk_level_id; ?>
+<?php
+$level = (int) $this->session->userdata('fk_level_id');
+$nama_lengkap = (string) $this->session->userdata('nama_lengkap');
+?>
 
 <body class="nav-md">
     <div class="container body">
@@ -78,7 +81,7 @@
                         </div>
                         <div class="profile_info">
                             <span>Selamat Datang,</span>
-                            <h2><?php echo $_SESSION['nama_lengkap']; ?>
+                            <h2><?php echo htmlspecialchars($nama_lengkap ?: 'Pengguna', ENT_QUOTES, 'UTF-8'); ?>
                                 <?= !empty($this->session->nama_cabang) ? '<br>(' . $this->session->nama_cabang . ')' : '' ?>
                             </h2>
                         </div>
@@ -204,12 +207,13 @@
                                 <?php } ?>
 
                                 <?php if (in_array($level, [1, 5])) { ?>
-                                <li><a><i class="fa fa-balance-scale"></i> Neraca <span class="fa fa-chevron-down"></span></a>
+                                <li><a><i class="fa fa-balance-scale"></i> Neraca <span
+                                            class="fa fa-chevron-down"></span></a>
                                     <ul class="nav child_menu">
                                         <li class="<?php if (isset($variabelnya)) {
                                                             echo 'active';
                                                         } ?>"><a
-                                                href="<?php echo base_url('#') ?>">Input</a>
+                                                href="<?php echo base_url('Neraca') ?>">Input</a>
                                         </li>
                                         <!-- <li class="<?php if (isset($variabelnya)) {
                                                             echo 'active';
@@ -393,7 +397,7 @@
                                 <a href="javascript:;" class="user-profile dropdown-toggle" data-toggle="dropdown"
                                     aria-expanded="false">
                                     <img src="<?php echo base_url('gentelella/') ?>production/images/avatar5.png"
-                                        alt=""><?php echo $_SESSION['nama_lengkap']; ?>
+                                        alt=""><?php echo htmlspecialchars($nama_lengkap ?: 'Pengguna', ENT_QUOTES, 'UTF-8'); ?>
                                     <span class=" fa fa-angle-down"></span>
                                 </a>
                                 <ul class="dropdown-menu dropdown-usermenu pull-right">
