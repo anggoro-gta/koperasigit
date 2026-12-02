@@ -77,19 +77,19 @@
                 </form>
                 <p align="center" class="col-md-12" style="color: white"> KKPRI. CANDA BHIRAWA &copy;2026</p>
                 <div class="login-information-buttons">
-                    <a href="<?= base_url('assets/pdf/file_1.pdf') ?>"
+                    <a href="<?= base_url('assets/pdf/TABEL_PINJAMAN_UANG_KKPRI_Canda_Bhirawa_ASN_PPPK.pdf') ?>"
                         target="_blank" rel="noopener noreferrer"
                         class="btn btn-outline-light login-information-button">
                         <span>TABEL PINJAMAN UANG KKPRI Canda Bhirawa ASN &amp; PPPK</span>
                         <i class="fa fa-arrow-right" aria-hidden="true"></i>
                     </a>
-                    <a href="<?= base_url('assets/pdf/file_2.pdf') ?>"
+                    <a href="<?= base_url('assets/pdf/TABEL_PINJAMAN_UANG_KKPRI_Canda_Bhirawa_PPPK_Paruh_Waktu.pdf') ?>"
                         target="_blank" rel="noopener noreferrer"
                         class="btn btn-outline-light login-information-button">
                         <span>TABEL PINJAMAN UANG KKPRI Canda Bhirawa PPPK Paruh Waktu</span>
                         <i class="fa fa-arrow-right" aria-hidden="true"></i>
                     </a>
-                    <a href="<?= base_url('assets/pdf/file_3.pdf') ?>"
+                    <a href="<?= base_url('assets/pdf/TABEL_PINJAMAN_BARANG_KKPRI_Canda_Bhirawa.pdf') ?>"
                         target="_blank" rel="noopener noreferrer"
                         class="btn btn-outline-light login-information-button">
                         <span>TABEL PINJAMAN BARANG KKPRI Canda Bhirawa</span>
